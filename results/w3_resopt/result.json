@@ -1,0 +1,133 @@
+{
+  "model": "w3_resopt",
+  "group": "HET",
+  "stage": "S-run",
+  "metric": "within_budget",
+  "value": 1.0,
+  "baseline": null,
+  "criteria": {
+    "metric_min": 1.0
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-22 08:25:07",
+  "extra": {
+    "seed": 777,
+    "item": "Robot_AI_Resource_Optimizer",
+    "models": {
+      "det": "base_fp32",
+      "seg": "seg_fastscnn",
+      "pol": "pol_flow"
+    },
+    "table": {
+      "det": {
+        "(416, False)": {
+          "p50": 3.45,
+          "p95": 3.46,
+          "vram": 0.094,
+          "util": 0.8
+        },
+        "(416, True)": {
+          "p50": 2.17,
+          "p95": 2.23,
+          "vram": 0.072,
+          "util": 0.798
+        },
+        "(512, False)": {
+          "p50": 3.94,
+          "p95": 3.96,
+          "vram": 0.107,
+          "util": 0.9
+        },
+        "(512, True)": {
+          "p50": 2.53,
+          "p95": 2.56,
+          "vram": 0.072,
+          "util": 0.898
+        },
+        "(608, False)": {
+          "p50": 5.48,
+          "p95": 5.51,
+          "vram": 0.122,
+          "util": 1.0
+        },
+        "(608, True)": {
+          "p50": 3.28,
+          "p95": 3.28,
+          "vram": 0.074,
+          "util": 0.998
+        }
+      },
+      "seg": {
+        "(416, False)": {
+          "p50": 1.62,
+          "p95": 1.65,
+          "vram": 0.099,
+          "util": 0.8
+        },
+        "(416, True)": {
+          "p50": 1.81,
+          "p95": 1.84,
+          "vram": 0.081,
+          "util": 0.798
+        },
+        "(512, False)": {
+          "p50": 1.68,
+          "p95": 1.71,
+          "vram": 0.114,
+          "util": 0.9
+        },
+        "(512, True)": {
+          "p50": 1.83,
+          "p95": 1.85,
+          "vram": 0.089,
+          "util": 0.898
+        },
+        "(608, False)": {
+          "p50": 1.78,
+          "p95": 1.8,
+          "vram": 0.131,
+          "util": 1.0
+        },
+        "(608, True)": {
+          "p50": 1.88,
+          "p95": 1.91,
+          "vram": 0.1,
+          "util": 0.998
+        }
+      },
+      "pol": {
+        "5": {
+          "p50": 0.87,
+          "p95": 0.88,
+          "vram": 0.05,
+          "util": 0.97
+        },
+        "10": {
+          "p50": 1.7,
+          "p95": 1.72,
+          "vram": 0.05,
+          "util": 1.0
+        }
+      }
+    },
+    "budget_ms": 60,
+    "vram_budget_gb": 6,
+    "chosen": {
+      "det": "608 px fp32",
+      "seg": "608 px fp32",
+      "policy_steps": 10
+    },
+    "predicted_p95_sum_ms": 9.03,
+    "measured_p50_ms": 7.15,
+    "measured_p95_ms": 7.21,
+    "utility": 3.0,
+    "peak_vram_gb": 0.14,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.002,
+  "end": "2026-12-22 08:25:15"
+}
